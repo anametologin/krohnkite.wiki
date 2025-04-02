@@ -25,14 +25,30 @@ You can turn off each dock place or determine the order in which the empty dock 
 
 ### Default settings for a docked window
 
-|Left/Right Dock        | Short Name | Default Value | Top/Bottom Dock       | Short Name | Default Value | 
-| :---                  | :---:      | :---:         | :---                  |  :---:     | :---:         |
-| Height                | `hh`       | 100%          | Height                | `vh`       | 25%           |
-| Wide                  | `hw`       | 25%           | Wide                  | `vw`       | 100%          |
-| Horizontal Gap        | `hgh`      | 0px           | Horizontal Gap        | `vgh`      | 0px           |
-| Vertical Gap          | `hgv`      | 0px           | Vertical Gap          | `vgv`      | 0px           |
-| Horizontal Alignment  | `he`       | Outside       | Horizontal Alignment  | `va`       | Center        |
-| Vertical Alignment    | `ha`       | Center        | Vertical Alignment    | `ve`       | Outside       |
-
+| Docks parameters      | Short Name | Default Value | Possible values       | 
+| :---                  | :---:      | :---:         | :---                  | 
+| Left/Right            ||||
+| Height                | `hh`       | 100%          | Height                | 
+| Wide                  | `hw`       | 25%           | Wide                  | 
+| Horizontal Gap        | `hgh`      | 0px           | Horizontal Gap        | 
+| Vertical Gap          | `hgv`      | 0px           | Vertical Gap          | 
+| Horizontal Alignment  | `he`       | Outside       | Horizontal Alignment  | 
+| Vertical Alignment    | `ha`       | Center        | Vertical Alignment    | 
+|Top/Bottom             ||||
+| Height                | `vh`       | 25%           ||
+| Wide                  | `vw`       | 100%          ||
+| Horizontal Gap        | `vgh`      | 0px           ||
+| Vertical Gap          | `vgv`      | 0px           ||
+| Horizontal Alignment  | `va`       | Center        ||
+| Vertical Alignment    | `ve`       | Outside       ||
 ### Surfaces configuration
+Overriding default parameters for every surface.
+
+Format: **`OuputName:ActivityId:VirtualDesktopName:shortname=value,shortname=value... <Enter>`**
+
+You can only write down parameters you want to change. You can see the short names in table above.
+| Example | Description |
+| :--- | :--- |
+| `HDMI-A-1:::hh=80,vw=80,ha=left` | override three params on all surfaces on monitor HDMI-A-1 |
+| `HDMI-A-1:99e10d31-e8f3-44aa-bbed-2a543f13fa54:Desktop 1:vgv=5,vgh=5,va=2,ve=middle` | override four params for one surface, make left/right dock gaps 5px, bottom vertical alignment, middle horizontal alignment   |
 
