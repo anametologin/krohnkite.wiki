@@ -54,7 +54,7 @@ You can only write down parameters you want to change. You can see the short nam
 | Example | Description |
 | :--- | :--- |
 | `HDMI-A-1:::hh=80,vw=80,ha=left` | override three params on all surfaces on monitor HDMI-A-1 |
-| `HDMI-A-1:99e10d31-e8f3-44aa-bbed-2a543f13fa54:Desktop 1:vgv=5,vgh=5,va=2,ve=middle` | override four params for one surface, make left/right dock gaps 5px, bottom vertical alignment, middle horizontal alignment   |
+| `HDMI-A-1:99e10d31-e8f3-44aa-bbed-2a543f13fa54:Desktop 1:vgv=5,vgh=5,va=2,ve=middle` | override four params for one surface, make in left/right dock: gaps 5px, vertical alignment-bottom, horizontal alignment - middle   |
 ### Window class configuration
 Overriding default parameters for the specified `WindowClass`.
 Format: **`WindowClass:SpecialFlag,SpecialFlag...:shortname=value,shortname=value...`**
