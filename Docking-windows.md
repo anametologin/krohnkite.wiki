@@ -62,6 +62,7 @@ Format: **`WindowClass:SpecialFlag,SpecialFlag...:shortname=value,shortname=valu
 | :--- | :--- |
 |  `pin`     |  docked window with this flag will displace another if their positions are equal   |
 |`left`,`right`,`top`,`bottom`|  use one of them to explicitly set the initial position|
+|`auto`      | automatically makes a window docked |
 
 | Example | Description |
 | :--- | :--- |
