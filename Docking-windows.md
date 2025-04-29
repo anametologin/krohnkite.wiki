@@ -67,5 +67,5 @@ Format: **`WindowClass:SpecialFlag,SpecialFlag...:shortname=value,shortname=valu
 | Example | Description |
 | :--- | :--- |
 | `org.kde.elisa:pin,top:hh=10` | if Elisa switches to dock it will have higher priority, top dock position and 10% of screen height|
-
+| `Conky:auto:`                 | Conky automatic docking |
 
