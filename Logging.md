@@ -61,3 +61,15 @@ Also, in addition to the fact that you can include only the modules you need, yo
 Examples:
 * `winclass=[konsole]` - some modules may be filtered by a window class, so this logs modules  will show only windows with class that contains `konsole` word. 
 * `!winclass=org.kde.elisa:org.kde.ruler` -Exclude Elisa and Kruler from log output 
+
+### Search a window parameters to filter, float etc.
+
+* Krohnkite options: options
+* Options->Debug new Windows
+* Reboot
+* Run `KSystemLog`
+* Push Ignore button
+* Type in filter string: `krohnkite`
+
+All created windows Krohnkite working with will be there.
+Every debug entry contains parameters except those that are false or empty.
