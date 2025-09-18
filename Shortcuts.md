@@ -13,52 +13,77 @@ option1=option2
 | Shortcut name         | Key Mode         |Default shortcut | Description   | 
 | :---                  | :---:            | :---:           | :---          | 
 | FocusNext             |  `dwm`           | `Meta+.`        | Focus Next Window in [stackingOrder](https://develop.kde.org/docs/plasma/kwin/api/#read-only-properties-1)|
-| FocusPrev             | `dwm`            |  `Meta+,`       | Focus Previous Window in [stackingOrder](https://develop.kde.org/docs/plasma/kwin/api/#read-only-properties-1)|
-| DWMLeft               | `dwm`            |  `Meta+h`       |Left window focus|
-| DWMRight              | `dwm`            |  `Meta+l`       |Right window focus|
-| FocusUp               |  `focus`         | `Meta+.`        | Window focus at the top |
-| FocusDown             | `focus`          |  `Meta+,`       | Window focus at the bottom|
-| FocusLeft             | `focus`          |  `Meta+h`       |Left window focus|
-| FocusRight            | `focus`          |  `Meta+l`       |Right window focus|
+| FocusPrev             | `dwm`            | `Meta+,`        | Focus Previous Window in [stackingOrder](https://develop.kde.org/docs/plasma/kwin/api/#read-only-properties-1)|
+| DWMLeft               | `dwm`            | `Meta+h`        |Left window focus|
+| DWMRight              | `dwm`            | `Meta+l`        |Right window focus|
+| FocusNext             |  `dwm`           | `Meta+.`        | Focus Next Window in [stackingOrder](https://develop.kde.org/docs/plasma/kwin/api/#read-only-properties-1)|
+| ShiftUp               | `dwm`            | `Meta+Shift+k`  | Move Next Window in [stackingOrder](https://develop.kde.org/docs/plasma/kwin/api/#read-only-properties-1)|
+| ShiftDown             | `dwm`            | `Meta+Shift+j`  | Move Previous Window in [stackingOrder](https://develop.kde.org/docs/plasma/kwin/api/#read-only-properties-1)|
+| FocusUp               | `focus`          | `Meta+.`        | Window focus at the top |
+| FocusDown             | `focus`          | `Meta+,`        | Window focus at the bottom|
+| FocusLeft             | `focus`          | `Meta+h`        |Left window focus|
+| FocusRight            | `focus`          | `Meta+l`        |Right window focus|
+| SwapUp                | `focus`          | `Meta+Shift+k`  |Move the window to the top|
+| SwapDown              | `focus`          | `Meta+Shift+j`  |Move the window to the bottom|
+| SwapLeft              | `focus`          | `Meta+Shift+h`  |Move the window to the left|
+| SwapRight             | `focus`          | `Meta+Shift+l`  |Move the window to the right|
 
+### Resizing shortcuts
 
+| Shortcut name         | Default shortcut | Description   | 
+| :---                  | :---:            | :---           | 
+| GrowWidth             | `Meta+Ctrl+l`    | Increases the width of the active window              |
+| GrowHeight            | `Meta+Ctrl+j`    | Increases the height of the active window              |
+| ShrinkWidth           | `Meta+Ctrl+h`    | Decreases the width of the active window             |
+| ShrinkHeight          | `Meta+Ctrl+k`    | Decreases the height of the active window             |
 
-  ShiftLeft: 9,
-  ShiftRight: 10,
-  ShiftUp: 11,
-  ShiftDown: 12,
+### Tile shortcuts
 
-  SwapUp: 13,
-  SwapDown: 14,
-  SwapLeft: 15,
-  SwapRight: 16,
+| Shortcut name         | Default shortcut | Description   | 
+| :---                  | :---:            | :---           | 
+| ToggleFloat           | `Meta+f`         | Toggle the window to/from float state              |
+| ToggleFloatAll        | `Meta+Shift+f`   | Toggle all windows on the surface  to/from float state              |
 
-  GrowWidth: 17,
-  GrowHeight: 18,
-  ShrinkWidth: 19,
-  ShrinkHeight: 20,
+### Layout dependent shortcuts
 
-  Increase: 21,
-  Decrease: 22,
-  ShiftIncrease: 22,
-  ShiftDecrease: 23,
+For a description, see the documentation for each layout (when I write it).
 
-  ToggleFloat: 24,
-  ToggleFloatAll: 25,
-  SetMaster: 26,
-  NextLayout: 27,
-  PreviousLayout: 28,
-  SetLayout: 29,
+| Shortcut name         | Default shortcut | 
+| :---                  | :---:            | 
+| Increase              | `Meta+i`         | 
+| Decrease              | `Meta+d`         | 
+| SetMaster             | `Meta+Return`    | 
+| Rotate                | `Meta+r`         |
+| RotatePart            | `Meta+Shift+r`   |
 
-  Rotate: 30,
-  RotatePart: 31,
+### Switch layout shortcuts
 
-  ToggleDock: 32,
+| Shortcut name         | Default shortcut | Description   | 
+| :---                  | :---:            | :---           | 
+| NextLayout            | `Meta+\`         | Switch to the next layout in a configurable layout order         |
+| PreviousLayout        | `Meta+|`         | Switch to the previous layout in a configurable layout order         |
+| PreviousLayout        | `Meta+|`         | Switch to the previous layout in a configurable layout order         |
+| TileLayout            | `Meta+t`         | Switch to Tile layout         |
+| MonocleLayout         | `Meta+m`         | Switch to Monocle layout         |
+| TreeColumnLayout      |                  | Switch to Tree Column layout         |
+| SpreadLayout          |                  | Switch to Spread layout         |
+| StairLayout           |                  | Switch to Stair layout         |
+| FloatingLayout        |                  | Switch to Floating layout         |
+| QuarterLayout         |                  | Switch to Quarter layout         |
+| StackedLayout         |                  | Switch to Stacked layout         |
+| BTreeLayout           |                  | Switch to Binary Tree layout         |
+| SpiralLayout          |                  | Switch to Spiral layout         |
+| ColumnsLayout         |                  | Switch to Columns layout         |
 
-  RaiseSurfaceCapacity: 33,
-  LowerSurfaceCapacity: 34,
+### Dock shortcuts
 
-  MetaMode: 35,
+| Shortcut name         | Default shortcut | Description   | 
+| :---                  | :---:            | :---           | 
+| ToggleDock            |                  | Toggle the window to/from dock         |
 
+### Surface shortcuts 
 
-### Shortcuts works only with Krohnkite Meta
+| Shortcut name         | Default shortcut | Description   | 
+| :---                  | :---:            | :---           | 
+| RaiseSurfaceCapacity  |                  | Raise capacity on active screen surface         |
+| LowerSurfaceCapacity  |                  | Lower capacity on active screen surface         |
