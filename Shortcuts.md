@@ -3,10 +3,10 @@
 | :---                  | :---:            | :---                | 
 | KrohnkiteMeta         |                  | >= 0.9.10.0         |
 
-Enable (or toggle) Meta Mode. Allows you to use some Krohnkite [functionality](https://github.com/anametologin/krohnkite/wiki/_new#shortcuts-works-only-with-krohnkite-meta) that don't have a KDE keyboard shortcut. You can remap Krohnkite shortcuts also. Configuration format, on every line: `firstShortcutName=secondShortcutName` where `firstShortcutName` - that what user press after Meta Mode is on, `secondShortcutName` - that what shortcut will run.
-Default Krohnkite Meta Settings:
+Enable (or toggle) Meta Mode. Allows you to use some Krohnkite [Krohnkite Meta shortcuts](#krohnkite-meta-shortcuts) that don't have a KDE keyboard shortcut. You can remap Krohnkite shortcuts also. Configuration format, on every line: `firstShortcutName=secondShortcutName` where `firstShortcutName` - that what user press after Meta Mode is on(cannot be a [meta](#krohnkite-meta-shortcuts) shortcut), `secondShortcutName` - that what shortcut will run(cannot be [layout](#layout-dependent-shortcuts) shortcut).
+#### Default Krohnkite Meta Settings:
 ```
-option1=option2
+RaiseSurfaceCapacity=ResetSurfaceCapacity
 ```
 ### Directional Shortcuts
 
@@ -87,3 +87,11 @@ For a description, see the documentation for each layout (when I write it).
 | :---                  | :---:            | :---           | 
 | RaiseSurfaceCapacity  |                  | Raise capacity on active screen surface         |
 | LowerSurfaceCapacity  |                  | Lower capacity on active screen surface         |
+
+### Krohnkite Meta shortcuts 
+
+All these shortcuts haven't KDE shortcut. Only way to call them is configure it in [Krohnkite Meta](#krohnkite-meta-shortcut)
+
+| Shortcut name         | Default shortcut in `Krohnkite Meta Mode` | Description   | 
+| :---                  | :---:                             | :---           | 
+| ResetSurfaceCapacity  | `RaiseSurfaceCapacity` shortcut   | Makes unlimited capacity on active screen surface         |
