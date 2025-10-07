@@ -29,6 +29,7 @@ You can see all the signals in [KWin Api](https://develop.kde.org/docs/plasma/kw
  5. `windowAdded`
  6. `windowActivated`
  7. `windowRemoved`
+ 8. `surfaceChanged`    version >= 0.9.10.0
 
 ##### Window signals log modules
 1. `activitiesChanged`
