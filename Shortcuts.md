@@ -92,6 +92,10 @@ For a description, see the documentation for each layout (when I write it).
 
 All these shortcuts haven't KDE shortcut. Only way to call them is configure it in [Krohnkite Meta](#krohnkite-meta-shortcut)
 
-| Shortcut name         | Default shortcut in `Krohnkite Meta Mode` | Description   | 
-| :---                  | :---:                             | :---           | 
-| ResetSurfaceCapacity  | `RaiseSurfaceCapacity` shortcut   | Makes unlimited capacity on active screen surface         |
+| Shortcut name             | Default shortcut in `Krohnkite Meta Mode` | Description   | 
+| :---                      | :---:                             | :---           | 
+| MetaResetSurfaceCapacity  | `RaiseSurfaceCapacity` shortcut   | Makes unlimited capacity on active screen surface         |
+| MetaFocusLeft             | `FocusLeft` shortcut              | Using the settings, you can configure different focus behavior. For example, to only focus floating windows. By default, this meta shortcut focus  monitors and virtual desktops.       |
+| MetaFocusRight             | `FocusRight` shortcut              | Using the settings, you can configure different focus behavior. For example, to only focus floating windows. By default, this meta shortcut focus  monitors and virtual desktops.     |
+| MetaFocusUp             | `FocusUp` shortcut              | Using the settings, you can configure different focus behavior. For example, to only focus floating windows. By default, this meta shortcut focus  monitors and virtual desktops.      |
+| MetaFocusDown             | `FocusDown` shortcut              | Using the settings, you can configure different focus behavior. For example, to only focus floating windows. By default, this meta shortcut focus  monitors and virtual desktops.       |
